@@ -1,0 +1,5 @@
+node_modules/
+test/screenshots/
+test/inject.min.js
+dist/
+.DS_Store

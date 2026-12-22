@@ -1,0 +1,12 @@
+{
+  "name": "gcal-zones",
+  "version": "1.0.2",
+  "private": true,
+  "license": "MIT",
+  "description": "Chrome extension: event times in several time zones beside Google Calendar's create box",
+  "scripts": {
+    "test": "node --test test/core.test.js",
+    "test:e2e": "node test/e2e.js",
+    "screenshots": "node docs/screenshots.js"
+  }
+}
